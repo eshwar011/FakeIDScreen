@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+backend/screening.db*
+backend/storage/uploads/*
+backend/storage/artifacts/*
+.env
